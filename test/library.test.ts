@@ -203,10 +203,16 @@ describe('citação ABNT', () => {
   });
 
   it('monta a forma curta quando não há referência pronta', () => {
-    const semAbnt = LEGISLATION_LIBRARY.find((e) => !e.abnt && e.authority && e.summary)!;
-    const citacao = formatAbnt(semAbnt.name);
+    const semAbnt = { ...LEGISLATION_LIBRARY[0], abnt: undefined, destaque: undefined };
+    const citacao = formatAbnt(semAbnt.name, semAbnt);
     expect(citacao.startsWith(semAbnt.authority)).toBe(true);
     expect(citacao).toContain(semAbnt.name);
+  });
+
+  it('todo ato tem referência ABNT completa e o trecho em negrito', () => {
+    // Só fica sem citação o ato que não se conseguiu abrir na fonte oficial (marcado como não verificado).
+    const faltam = LEGISLATION_LIBRARY.filter((e) => (!e.abnt || !e.destaque) && e.status !== 'nao_verificado').map((e) => e.name);
+    expect(faltam).toEqual([]);
   });
 
   it('marca a revogação em vez de citar a norma como viva', () => {
