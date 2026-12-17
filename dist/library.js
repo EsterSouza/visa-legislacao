@@ -61,6 +61,8 @@ const V17 = '2026-10-17';
 const V18 = '2026-10-18';
 /** Lei 15.524/2026: estratégia nacional de qualidade da assistência privada e multa diária (art. 8º-A da Lei 9.782). */
 const V19 = '2026-11-12';
+/** Diagnóstico por imagem sem radiação ionizante: sonda endocavitária, desinfetante e laudo (Núcleo Endo, Rio). */
+const V20 = '2026-12-17';
 export const LEGISLATION_LIBRARY = [
     // ── ANVISA — estruturantes de serviço de saúde e estética ────────────────
     {
@@ -356,6 +358,23 @@ export const LEGISLATION_LIBRARY = [
         researchNotes: 'Fichas da pesquisa de 05/10/2026 (ações do roteiro de estética do InspecVISA; texto integral em docs/referencias/textos):\n- art. 4º, parágrafo único: "normas e rotinas técnicas de procedimentos padronizadas, atualizadas, registradas e acessíveis aos profissionais envolvidos" (est-066, est-069)\n- art. 5º, IV: "saneantes." (est-066)\n- art. 6º: "devendo a terceirização obrigatoriamente ser feita mediante contrato formal." (est-065)\n- art. 7º, § 2º: "deve monitorar a execução do Plano de Gerenciamento e promover a avaliação anual da sua efetividade" (est-013)\n- art. 7º, § 2º: "monitorar a execução do Plano de Gerenciamento e promover a avaliação anual da sua efetividade." (est-065)\n- art. 8º: "O estabelecimento de saúde deve registrar de forma sistemática a execução das atividades de cada etapa do gerenciamento" (est-057)\n- art. 12: "todas as atribuições e responsabilidades profissionais estejam formalmente designadas, descritas, divulgadas e compreendidas pelos envolvidos" (est-113)\n- art. 14: "não seja permitida a guarda e consumo de alimentos e bebidas, bem como demais objetos alheios ao setor." (est-067, est-071)\n- art. 15: "O estabelecimento de saúde deve dispor de mecanismos que permitam a rastreabilidade das tecnologias citadas no Art. 2º." (est-015, est-062, est-068, est-070)\n- art. 16: "por um prazo mínimo de 5 (cinco) anos, para efeitos de ações de vigilância sanitária" (est-013)\n- art. 16: "por um prazo mínimo de 5 (cinco) anos, para efeitos de ações de vigilância sanitária." (est-058, est-065)\n- art. 19: "deve notificar ao Sistema Nacional de Vigilância Sanitária os eventos adversos e queixas técnicas envolvendo as tecnologias em saúde" (est-112)\n- art. 19: "O estabelecimento de saúde deve notificar ao Sistema Nacional de Vigilância Sanitária os eventos adversos e queixas técnicas envolvendo as tecnologias em saúde" (est-058)\n- art. 5º: "produtos para saúde, incluindo equipamentos de saúde; II - produtos de higiene e cosméticos; III - medicamentos; e IV - saneantes" (est-109)\n- art. 6º: "devendo a terceirização obrigatoriamente ser feita mediante contrato formal" (est-109)\n- art. 7º: "designar profissional com nível de escolaridade superior, com registro ativo junto ao seu conselho de classe, quando couber" (est-109)\n- art. 7º, § 2º: "deve monitorar a execução do Plano de Gerenciamento e promover a avaliação anual da sua efetividade" (est-109)\n- art. 8º: "O estabelecimento de saúde deve registrar de forma sistemática a execução das atividades de cada etapa do gerenciamento de tecnologias em saúde." (est-105)\n- art. 16: "na ausência desta, por um prazo mínimo de 5 (cinco) anos, para efeitos de ações de vigilância sanitária" (est-108)\n- art. 16: "por um prazo mínimo de 5 (cinco) anos, para efeitos de ações de vigilância sanitária" (est-109)\n- art. 19: "deve notificar ao Sistema Nacional de Vigilância Sanitária os eventos adversos e queixas técnicas envolvendo as tecnologias em saúde" (est-102)\n- arts. 5º, IV, e 14: "não seja permitida a guarda e consumo de alimentos e bebidas, bem como demais objetos alheios ao setor" (est-100)' +
             '\n\n' +
             'Conferência na fonte (revisão das referências dos planejamentos, item N013, veredito "confirmado"): Aberto no Anvisalegis: RDC nº 509, de 27/05/2021 (retificada no DOU de 02/06/2021), Anvisa, ementa conferida, situação \'Vigente\'. Revoga as RDC 2/2010 e 20/2012 (art. 21). Citação mais recente correta. Citações anteriores usavam cópia da SES-SC (texto sem URL) e PDF do Saúde Legis.',
+    },
+    {
+        name: 'RDC Anvisa nº 700/2022',
+        authority: 'BRASIL. Agência Nacional de Vigilância Sanitária (ANVISA)',
+        summary: 'Produtos com ação antimicrobiana usados em artigos críticos e semicríticos, e seu registro: desinfetante de nível intermediário, desinfetante de alto nível e esterilizante. Revogou a RDC 35/2010.',
+        abnt: `BRASIL. Agência Nacional de Vigilância Sanitária (ANVISA). Resolução da Diretoria Colegiada - RDC nº 700, de 13 de maio de 2022. Dispõe sobre produtos com ação antimicrobiana utilizados em artigos críticos e semicríticos, e seu registro. Brasília, DF: Anvisa, 2022. Disponível em: https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&tipo=RDC&numeroAto=00000700&seqAto=000&valorAno=2022&orgao=RDC/DC/ANVISA/MS&cod_modulo=134&cod_menu=1696.`,
+        destaque: 'Resolução da Diretoria Colegiada - RDC nº 700, de 13 de maio de 2022',
+        url: 'https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&tipo=RDC&numeroAto=00000700&seqAto=000&valorAno=2022&orgao=RDC/DC/ANVISA/MS&cod_modulo=134&cod_menu=1696',
+        segments: ['saude', 'estetica'],
+        status: 'vigente',
+        verifiedAt: V20,
+        researchNotes: 'Conferida no Anvisalegis em 17/12/2026, situação "Vigente". Publicada no DOU de 18/05/2022, em vigor desde 01/06/2022 (art. 30). Revoga só a RDC 35/2010 (art. 29); a RDC 31/2011 não é citada.\n'
+            + '- art. 5º, d: artigo semicrítico "Requer desinfecção de alto nível ou esterilização para seu uso".\n'
+            + '- art. 5º, j: desinfetante de alto nível "destrói todos os microrganismos em um período de tempo comprovado, exceto um número elevado de esporos bacterianos".\n'
+            + '- art. 6º: classes desinfetante de nível intermediário, desinfetante de alto nível e esterilizante.\n'
+            + '- art. 22, VII e VIII: o rótulo traz o tempo de contato e as limitações de uso, "incluindo para quais materiais são indicados".\n'
+            + 'Citada no roteiro de saúde para a sonda transvaginal e transretal de ultrassom (sau-215, sau-216).',
     },
     {
         name: 'RDC Anvisa nº 751/2022',
@@ -3752,6 +3771,35 @@ Artigos que importam para roteiro de inspeção:
         segments: ['saude', 'estetica'],
         status: 'vigente',
         verifiedAt: V7,
+    },
+    {
+        name: 'Resolução CFM nº 1.361/1992',
+        authority: 'BRASIL. Conselho Federal de Medicina (CFM)',
+        summary: 'A execução e a interpretação do exame de ultrassonografia em seres humanos, e a emissão do laudo, são de competência exclusiva do médico.',
+        url: 'https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/1992/1361_1992.pdf',
+        abnt: `CONSELHO FEDERAL DE MEDICINA. Resolução CFM nº 1.361, de 9 de dezembro de 1992. A execução e a interpretação de exame ultra-sonográfico entre seres humanos, assim como a emissão do respectivo laudo é da exclusiva competência do médico. Diário Oficial da União, Brasília, DF, seção 1, p. 17186, 14 dez. 1992. Disponível em: https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/1992/1361_1992.pdf`,
+        destaque: 'Diário Oficial da União',
+        segments: ['saude'],
+        status: 'vigente',
+        verifiedAt: V20,
+        researchNotes: 'PDF oficial lido em 17/12/2026 (retificação no DOU de 07/01/1993, seção 1, p. 178). Art. 1º: "É da exclusiva competência do médico a execução e a interpretação do exame ultra-sonográfico em seres humanos, assim como a emissão do respectivo laudo." '
+            + 'A página de normas do CFM não mostrou a situação (visualizador com senha); a vigência vem da Resolução CFM nº 2.235/2019, que a cita nos considerandos, e do Manual de Vistoria (roteiros de 12/01/2026), que aponta irregularidade com base nela. Citada no sau-223.',
+    },
+    {
+        name: 'Resolução CFM nº 2.235/2019',
+        authority: 'BRASIL. Conselho Federal de Medicina (CFM)',
+        summary: 'Exames de serviços médicos (patologia clínica, radiologia e diagnóstico por imagem e outros) ficam sob responsabilidade de médico registrado no CRM, com laudo médico; no ultrassom, quem faz o exame emite o laudo.',
+        url: 'https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2019/2235_2019.pdf',
+        abnt: `CONSELHO FEDERAL DE MEDICINA. Resolução CFM nº 2.235, de 15 de agosto de 2019. Os exames realizados em serviços médicos devem ser acompanhados dos respectivos laudos. A responsabilidade pela execução e pelos laudos destes exames pode ser assumida por diferentes médicos. Diário Oficial da União, Brasília, DF, seção 1, p. 76, 1 out. 2019. Disponível em: https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2019/2235_2019.pdf`,
+        destaque: 'Diário Oficial da União',
+        segments: ['saude'],
+        status: 'vigente',
+        verifiedAt: V20,
+        researchNotes: 'PDF oficial lido em 17/12/2026. Revoga a Resolução CFM nº 813/1977 (art. 6º).\n'
+            + '- art. 1º: exames de radiologia e diagnóstico por imagem "sob a responsabilidade de médico devidamente registrado no CRM de jurisdição da origem de sua execução".\n'
+            + '- art. 3º, parágrafo único: nos exames "com emprego de ultrassom, os endoscópicos e os procedimentos intervencionistas", o mesmo médico que realiza emite o laudo.\n'
+            + '- art. 5º, parágrafo único: "O laudo de exame especializado deve ser emitido por médico com registro de qualificação de especialista no CRM, na respectiva área."\n'
+            + 'A página de normas do CFM não mostrou a situação (visualizador com senha); o Manual de Vistoria (roteiros de 12/01/2026) aponta irregularidade com base nos arts. 1º, 2º, 3º e 5º. Citada no sau-223.',
     },
     {
         name: 'Resolução CFM nº 1.886/2008',
