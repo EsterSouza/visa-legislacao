@@ -86,6 +86,9 @@ const V19 = '2026-11-12';
 /** Diagnóstico por imagem sem radiação ionizante: sonda endocavitária, desinfetante e laudo (Núcleo Endo, Rio). */
 const V20 = '2026-12-17';
 
+/** Conferidas em 22/12/2026 para a autoinspeção de embelezamento. */
+const V21 = '2026-12-22';
+
 export const LEGISLATION_LIBRARY: LegislationEntry[] = [
   // ── ANVISA — estruturantes de serviço de saúde e estética ────────────────
   {
@@ -2361,6 +2364,17 @@ Artigos que importam para roteiro de inspeção:
     status: 'vigente_com_alteracoes',
     verifiedAt: V15,
     researchNotes: 'Conferência na fonte (revisão das referências dos planejamentos, item N089, veredito "confirmado"): Conferido no portal da ALMG (texto atualizado): Lei nº 13.317, de 24 de setembro de 1999, ementa \'Contém o Código de Saúde do Estado de Minas Gerais.\', idêntica à da citação. O texto traz notas de dispositivos acrescentados e alterados por leis posteriores, sem aviso de revogação.',
+  },
+  {
+    name: 'Resolução SES/MG nº 8.115/2022',
+    authority: 'MINAS GERAIS (Estado). Secretaria de Estado de Saúde',
+    summary: 'Regulamento sanitário dos serviços de interesse da saúde em MG: beleza, tatuagem, piercing e outros. Esterilização, ficha do cliente e vacinas.',
+    url: 'https://www.legisweb.com.br/legislacao/?id=430586',
+    uf: 'MG',
+    segments: ['estetica'],
+    status: 'nao_verificado',
+    verifiedAt: V21,
+    researchNotes: 'Texto lido no LegisWeb em 22/12/2026, que não mostra alteração nem revogação. Vigência não conferida em fonte oficial. Alcança beleza (art. 2º, § 1º, XI) e tatuagem e piercing (XVI). Exige teste biológico semanal (art. 41, § 3º), ficha do cliente (art. 54) e vacinas de quem faz procedimento invasivo (art. 55).',
   },
   {
     name: 'Resolução SES/MG nº 10.601/2025',
