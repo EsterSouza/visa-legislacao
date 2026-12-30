@@ -109,6 +109,13 @@ describe('extração de citação livre', () => {
     ]);
   });
 
+  it('no plural também descarta: itens e arts.', () => {
+    expect(extractBaseLegislation('Resolução CFM nº 1.886/2008, itens 2.1.1 e 8.1 a 8.5; Resolução CFO nº 118/2012, arts. 1º e 2º')).toEqual([
+      'Resolução CFM nº 1.886/2008',
+      'Resolução CFO nº 118/2012',
+    ]);
+  });
+
   it('ignora trecho que é só sub-referência', () => {
     expect(extractBaseLegislation('Art. 12; § 3º')).toEqual([]);
   });

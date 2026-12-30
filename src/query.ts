@@ -29,7 +29,7 @@ const ACT_PATTERNS: RegExp[] = [
   /\bResolu[cç][aã]o\s+(?:n[oº.]?\s*)?([\d.]+(?:[-/]\d{2,4})?)/i,
 ];
 
-const SUBREF_TAIL = /[,\s]+(al[íi]nea|inciso|artigo|art\.|§|par[aá]grafo|item|subitem|cap[íi]tulo).*/i;
+const SUBREF_TAIL = /[,\s]+(al[íi]nea|inciso|artigo|arts?\.|§|par[aá]grafo|item|itens|subitem|subitens|cap[íi]tulo).*/i;
 
 /**
  * Extrai apenas a legislação base de um texto bruto, descartando sub-referências
