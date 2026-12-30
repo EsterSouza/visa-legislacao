@@ -59,6 +59,16 @@ GitHub, sem git e sem chave SSH no pipeline (npm normaliza dependência `github:
 `npm install` roda `prepare`, que recompila o `dist`. **Commite o `dist` junto com a
 mudança do `src`** e publique uma tag nova; é ela que os apps apontam.
 
+## O que cada norma exige do embelezamento
+
+`src/exigencias.ts` diz, para cada norma estadual ou municipal, o que ela exige e em que artigo
+(`EXIGENCIAS_EMBELEZAMENTO`). O estado e a cidade vêm do verbete em `library.ts`. O módulo é um
+acréscimo: quem só usa a biblioteca de normas não muda nada.
+
+- Só entra exigência lida na fonte oficial, com a norma em vigor. O teste cobra o verbete e a data.
+- Estufa: a base registra o que cada norma diz, mas os apps pedem autoclave de todo mundo (decisão da
+  Ester, 30/12/2026). A Anvisa entra como orientação (`ORIENTACAO_DA_ANVISA_SOBRE_AUTOCLAVE`), e não como lei.
+
 ## Editar a base
 
 Os verbetes ficam em [`src/library.ts`](src/library.ts), que é a única cópia — nos

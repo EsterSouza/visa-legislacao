@@ -33,3 +33,12 @@ export {
   type RiscoCnae,
   type TaxaSanitaria,
 } from './riscoCnae.js';
+
+export {
+  EXIGENCIAS_EMBELEZAMENTO,
+  ORIENTACAO_DA_ANVISA_SOBRE_AUTOCLAVE,
+  REQUISITOS_EMBELEZAMENTO,
+  type AtividadeDeEmbelezamento,
+  type ExigenciasDaNorma,
+  type RequisitoDeEmbelezamento,
+} from './exigencias.js';
