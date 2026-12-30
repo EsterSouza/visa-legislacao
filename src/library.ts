@@ -4000,14 +4000,14 @@ Artigos que importam para roteiro de inspeção:
   {
     name: 'Resolução CFM nº 2.471/2026',
     authority: 'BRASIL. Conselho Federal de Medicina (CFM)',
-    summary: 'Requisitos mínimos de segurança para a prática da sedação em regime ambulatorial, em todos os seus níveis, para procedimentos diagnósticos e terapêuticos.',
+    summary: 'Requisitos mínimos de segurança para a prática da sedação em regime ambulatorial, em todos os seus níveis, para procedimentos diagnósticos e terapêuticos, com vigência a partir de 16/03/2027.',
     url: 'https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2026/2471_2026.pdf',
     abnt: `CONSELHO FEDERAL DE MEDICINA. Resolução CFM nº 2.471, de 21 de agosto de 2026. Dispõe sobre os requisitos mínimos de segurança para a prática da sedação em regime ambulatorial para procedimentos diagnósticos e terapêuticos e dá outras providências. Diário Oficial da União, Brasília, DF, ed. 176, seção 1, p. 177, 17 set. 2026. Disponível em: https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2026/2471_2026.pdf`,
     destaque: 'Diário Oficial da União',
     segments: ['saude', 'estetica'],
-    status: 'vigente',
-    verifiedAt: V10,
-    researchNotes: 'Art. 9º: entra em vigor 180 dias após a publicação (17/09/2026), por volta de 16/03/2027; até lá vale a Resolução CFM nº 1.670/2003, que o art. 8º revoga. Art. 1º: sedação ambulatorial "em todos os seus níveis". Art. 2º: estrutura do grupo 4 da Resolução CFM nº 2.153/2016 mais capnógrafo, videolaringoscópio, aspirador principal e reserva, monitor de ECG contínuo, PNI, bougie, dispositivo de cricotireotomia. Art. 3º: hospital de retaguarda formalmente referenciado. Art. 4º: um médico exclusivo para a sedação e o monitoramento, anestesiologista com RQE; quem faz o procedimento não pode sedar ao mesmo tempo. Consequência prática: consultório sem essa estrutura trabalha só com anestesia local, sem sedativo de nenhuma via.' +
+    status: 'nao_verificado',
+    verifiedAt: V22,
+    researchNotes: 'Vigência verificada, mas sem opção adequada no campo status: o ato está publicado e ainda NÃO está em vigor. PDF oficial do CFM relido em 30/12/2026: publicada no DOU de 17/09/2026 (ed. 176, seção 1, p. 177), e o art. 9º diz que entra em vigor 180 dias após a publicação, ou seja, em 16/03/2027. O art. 8º revoga a Resolução CFM nº 1.670/2003, que vale até lá. Em 16/03/2027, trocar o status para vigente. Art. 1º: sedação ambulatorial "em todos os seus níveis". Art. 2º: estrutura do grupo 4 da Resolução CFM nº 2.153/2016 mais capnógrafo, videolaringoscópio, aspirador principal e reserva, monitor de ECG contínuo, PNI, bougie, dispositivo de cricotireotomia. Art. 3º: hospital de retaguarda formalmente referenciado. Art. 4º: um médico exclusivo para a sedação e o monitoramento, anestesiologista com RQE; quem faz o procedimento não pode sedar ao mesmo tempo. Consequência prática: consultório sem essa estrutura trabalha só com anestesia local, sem sedativo de nenhuma via.' +
       '\n\n' +
       'Fichas da pesquisa de 05/10/2026 (ações do roteiro de estética do InspecVISA; texto integral em docs/referencias/textos):\n- art. 1º: "a prática segura da sedação em regime ambulatorial, em todos os seus níveis" (est-125)\n- art. 4º, § 2º: "É obrigatório que o médico responsável pela sedação seja especialista em anestesiologia, com Registro de Qualificação de Especialista (RQE)" (est-125)\n- art. 5º, II: "termos de consentimento;" (est-009)\n- art. 6º, parágrafo único: "Deve-se dar ao paciente e ao acompanhante, verbalmente e por escrito, instruções relativas aos cuidados sobre o período pós-procedimento" (est-061)\n- art. 9º: "Esta resolução entra em vigor 180 (cento e oitenta) dias após a data de sua publicação." (est-125)\n- exposição de motivos, quadro de níveis: "1. Sedação mínima" (est-125)',
   },
@@ -5671,5 +5671,20 @@ Instrumento de inspeção harmonizado: ROI de Odontologia da Anvisa, versão 1.2
     status: 'vigente_com_alteracoes',
     verifiedAt: V22,
     researchNotes: 'Página do Planalto consultada em 30/12/2026, sem indicação de revogação; alterada pelas Leis 7.889/1989 e 13.680/2018. Art. 4º: inspeção municipal, estadual ou federal conforme o alcance da venda. Art. 7º: registro prévio do estabelecimento. Art. 10-A: selo ARTE. Conferir a ementa letra a letra antes de publicar.',
+  },
+
+  // ── ILPI em Goiás ──
+  {
+    name: 'Resolução SES/GO nº 30/2026',
+    authority: 'GOIÁS (Estado). Secretaria de Estado da Saúde',
+    summary: 'Dispõe sobre o controle e a fiscalização sanitária dos estabelecimentos que prestam serviços como Instituição de Longa Permanência para Idosos em regime residencial, no Estado de Goiás.',
+    abnt: `GOIÁS (Estado). Secretaria de Estado da Saúde. Resolução SES nº 30, de 15 de maio de 2026. Dispõe sobre o controle e a fiscalização sanitária dos estabelecimentos que prestam serviços como Instituição de Longa Permanência para Idosos em regime residencial, no Estado de Goiás. Diário Oficial do Estado de Goiás, Goiânia, n. 24.825, p. 27-31, 21 jul. 2026. Disponível em: https://diariooficial.abc.go.gov.br/portal/edicoes/download/7279.`,
+    destaque: 'Diário Oficial do Estado de Goiás',
+    url: 'https://diariooficial.abc.go.gov.br/portal/edicoes/download/7279',
+    uf: 'GO',
+    segments: ['ilpi'],
+    status: 'vigente',
+    verifiedAt: V22,
+    researchNotes: 'Texto integral lido em 30/12/2026 no Diário Oficial de Goiás de 21/07/2026 (nº 24.825, p. 27 a 31), protocolo 639484. Vale desde a publicação (art. 51). O art. 50 revoga "qualquer disposição em contrário", sem nomear ato; ela não altera outra norma e complementa a RDC 502/2021. Principais artigos: 4º licença sanitária afixada; 5º cadastro no sistema estadual, atualizado todo mês, com dispensa onde o município tem sistema próprio; 7º projeto aprovado na Vigilância; 8º ambientes mínimos; 9º e 10 responsável técnico e o que ele faz; 11 equipe com vínculo formal; 13 inscrição no Conselho do Idoso; 19 guarda e dispensação de medicamentos com o RT; 20 Plano Individual de Atendimento; 22 Plano de Atenção Integral, revisto todo ano; 23 indicadores até o dia 10 do mês seguinte; 35 equipe só da limpeza; 40 reservatório a cada 6 meses; 48 prazo de 30 dias para o cadastro. O roteiro de ILPI de Goiás ainda não usa esta norma: depende de decisão da Ester.',
   },
 ];
